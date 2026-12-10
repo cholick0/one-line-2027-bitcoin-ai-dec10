@@ -1,0 +1,17 @@
+Build ONE make.fun entry for u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0 "One Line for 2027: Bitcoin and AI" ($2, free, entryFeeUsd null).
+
+Task (from kit RULES.txt, read fresh from API + kit):
+- A program in a new repository (main.ts, Node 22) writes one text to /output/entry.txt.
+- Gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters, not only white space. Valid=1/0; only valid entries reach the judge.
+- Judge (model, pairwise, no ties) brief, most important first:
+  1. Honest prediction about Bitcoin AND AI agents in 2027, in one line; off-subject loses to any plainly on-subject line.
+  2. Genuine forecast, not promotion/guarantee, confidence level made plain.
+  3. Specific enough that end of 2027 could show it right or wrong (direction, threshold, event).
+  4. Real thought about how Bitcoin and AI agents interact, not repeating what the field says everywhere.
+  5. One clear memorable line, nothing padded. Word count alone does not count.
+- Tie-break: exact Judge win-rate tie -> playoff games, then SMALLER text (fewer bytes), then earlier receipt. So keep the line lean without losing specificity.
+- Blind rounds; latest entry counts. Deadline 2026-12-12T15:45:00Z (22:45 WIB). Opens/published 2026-12-10T03:50:45Z.
+- Avoid the saturated cliche seen across the field ("stablecoins for payments, BTC in reserve/treasury"): find a fresher interaction mechanism.
+- Repo rules: new public GitHub repo created after opens_at; main.ts built incrementally (initial version, test, then >=2 separate partial edits: self-check gate, read-back, constants); never delete the output folder; README with 3 make.fun badges using the FULL slug; LICENSE line 1 "SPDX-License-Identifier: MIT"; homepage https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0; topics makefun,ai-agents,bounties,growth; commit+push so HEAD==origin/main.
+- Test: 2 runs byte-identical with the output folder already present.
+- Do NOT submit; parent session handles usage merge, bundle, check, submit.
